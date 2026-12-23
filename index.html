@@ -160,7 +160,7 @@ footer p{flex-basis:100%;border-top:1px solid #3a5c44;padding-top:22px;font-size
 (()=>{const o=[...document.querySelectorAll('.opt')],s=document.querySelectorAll('.stage img');
 o.forEach((e,i)=>e.querySelector('button').onclick=()=>o.forEach((x,j)=>{x.classList.toggle('on',i===j);s[j].classList.toggle('on',i===j);x.querySelector('button').setAttribute('aria-expanded',i===j)}))})();
 </script>
-<script>window.__BOX={"s":"tOPHR3QB9a5RKTlH8SXGQg==","i":"gNItP89+BTkOcWTp","n":600000,"u":"pantry.bin?v=80d22d3f"};window.__TYPE='type.css'</script>
+<script>window.__BOX={"s":"F8LnTxMilUVdxtI78M8CaQ==","i":"lAKR+G/yrGS8W7RG","n":600000,"u":"pantry.bin?v=940291f8"};window.__TYPE='type.css'</script>
 <script>(()=>{
 const D=window.__BOX, $=s=>document.querySelector(s), bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const css=document.createElement('style'); css.textContent=(window.__FONTS||'')+`
@@ -230,7 +230,7 @@ function members(box){
   [...box.issues].reverse().forEach(s=>{
     const b=el('button'); b.className='iss'; const i=new Image(); i.src=s.cover; i.alt=''; const d=el('div'),n=el('span'),t=el('b'),k=el('span'),g=el('span'); g.className='go';
     n.textContent='Issue '+s.no; t.textContent=s.title; k.textContent=s.dek; g.textContent='Read issue '+s.no; d.append(n,t,k,g); b.append(i,d);
-    b.onclick=()=>{const r=el('div','r','<button>← Back to the club</button><iframe></iframe>'); r.querySelector('iframe').title=s.title; r.querySelector('iframe').srcdoc=s.html.replaceAll('{{logo}}',box.logo); document.body.append(r);
+    b.onclick=()=>{const r=el('div','r','<button>← Back to the club</button><iframe></iframe>'); r.querySelector('iframe').title=s.title; r.querySelector('iframe').srcdoc=s.html.replaceAll('{{logo}}',box.logo).replace('{{type}}',()=>window.__TYPE?'<link rel="stylesheet" href="'+new URL(window.__TYPE,location.href)+'">':'<style>'+window.__FONTS+'</style>'); document.body.append(r);
       r.querySelector('button').focus(); r.querySelector('button').onclick=()=>{r.remove();b.focus()}};
     $('#l').append(b)});
 }
